@@ -1,0 +1,146 @@
+{
+    "Scale": {
+        "rootName": "A",
+        "patternName": "Minor",
+        "scaleNotes": {
+            "type": 0,
+            "data": 2741
+        },
+        "toggleMask": {
+            "type": 0,
+            "data": 4095
+        },
+        "autoKeyDetect": false
+    },
+    "Chords": {
+        "chordsEnabled": true,
+        "octaveShift": 1,
+        "octaveFollow": true,
+        "rootNoteBassline": true,
+        "chordPreset": "Custom",
+        "customPreset": {
+            "0": {
+                "chordRoot": 0,
+                "chordType": 2
+            },
+            "1": {
+                "chordRoot": 0,
+                "chordType": 0
+            },
+            "2": {
+                "chordRoot": 2,
+                "chordType": 3
+            },
+            "3": {
+                "chordRoot": 3,
+                "chordType": 5
+            },
+            "4": {
+                "chordRoot": 0,
+                "chordType": 0
+            },
+            "5": {
+                "chordRoot": 5,
+                "chordType": 2
+            },
+            "6": {
+                "chordRoot": 0,
+                "chordType": 0
+            },
+            "7": {
+                "chordRoot": 7,
+                "chordType": 2
+            },
+            "8": {
+                "chordRoot": 8,
+                "chordType": 1
+            },
+            "9": {
+                "chordRoot": 0,
+                "chordType": 0
+            },
+            "10": {
+                "chordRoot": 10,
+                "chordType": 1
+            },
+            "11": {
+                "chordRoot": 0,
+                "chordType": 0
+            }
+        },
+        "voicingPreset": "Cluster"
+    },
+    "Pitch": {
+        "pitchEnabled": true,
+        "pitchStickiness": 1.0,
+        "pitchInputGain": 0.5,
+        "pitchBendEnabled": false,
+        "pitchBendRange": 12,
+        "velocityResponse": false
+    },
+    "triggers": {
+        "triggersEnabled": true,
+        "triggersInfo": [],
+        "numTriggers": 0,
+        "triggersData": {}
+    },
+    "triggerKit": "808",
+    "synthPreset": "Pure",
+    "chordsPreset": "Pad",
+    "synthEngineState": "{\"legacyModulations\":[[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]],\"parameters\":[1,0.5,0.05000000074505806,0.0010000000474974513,1,0.10000000149011612,0,1,0,0,0.07894737273454666,0.5,0.0625,0.800000011920929,0.800000011920929,0.800000011920929,0,0.5,0.5492308139801025,0.07500000298023224,0.5492308139801025,0.07500000298023224,0.5492308139801025,0.07500000298023224,0.5492308139801025,0.07500000298023224,1,0,1,0,0.5,0,0,0,0,0.23999999463558197,0.699999988079071,0,0,1,0,0,0,0.5,0,0,0.1250000149011612,0.3080059289932251,0,0.2500000298023224,0,0.20000000298023224,0,0,1,0,1,0,0,1,0,0.8610395193099976,0,0.1111111119389534,0.32691454887390137,0,0,0.3460015654563904,0.5,0.5,1,0,0.3047979176044464,0.5,0.5,0.5,0,0.4999999701976776,0.39551815390586853,0.8610395193099976,0.15000000596046448,0.3571428656578064,0,0,0,0,0,0,0.05882352963089943,0,0,0,0.05882352963089943,0,0,0,0.05882352963089943,0,0,0,0.05882352963089943,0],\"partials\":[1,0.25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],\"pitchBendEnabled\":false,\"slots\":[{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0}],\"version\":4,\"waveform\":2}",
+    "chordsEngineState": "{\"legacyModulations\":[[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]],\"parameters\":[0.5,0.5,0.15000000596046448,0.004000000189989805,1,0.30000001192092896,0.5,0.3499999940395355,0.009999999776482582,0.035999998450279236,0.5,0.035999998450279236,0.20250000059604645,0.8199999928474426,0.10000000149011612,0.75,0.20000000298023224,0.5,0.5492308139801025,0.07500000298023224,0.5492308139801025,0.07500000298023224,0.5492308139801025,0.07500000298023224,0.5492308139801025,0.07500000298023224,1,0,1,0,0.5,0,0,0,0,0.23999999463558197,0.699999988079071,0,0,1,0,0,0,0.5,0,0,0.1250000149011612,0.3080059289932251,0,0.2500000298023224,0,0.20000000298023224,0,0,1,0,1,0,0,1,0,0.8610395193099976,0,0.1111111119389534,0.32691454887390137,0,0,0.3460015654563904,0.5,0.5,1,0,0.3047979176044464,0.5,0.5,0.5,0,0.4999999701976776,0.39551815390586853,0.8610395193099976,0.15000000596046448,0.3571428656578064,0,0,0,0,0,0,0.05882352963089943,0,0,0,0.05882352963089943,0,0,0,0.05882352963089943,0,0,0,0.05882352963089943,0],\"partials\":[1,0.25,0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],\"pitchBendEnabled\":false,\"slots\":[{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0},{\"amount\":0,\"bipolar\":false,\"curve\":0,\"destination\":0,\"smoothingSeconds\":0.004999999888241291,\"source\":0}],\"version\":4,\"waveform\":0}",
+    "AAAInputThresholds": {
+        "min": 0.0,
+        "max": 127.0
+    },
+    "EEEInputThresholds": {
+        "min": 0.0,
+        "max": 127.0
+    },
+    "OOOInputThresholds": {
+        "min": 0.0,
+        "max": 127.0
+    },
+    "AAAOutputThresholds": {
+        "min": 0.0,
+        "max": 127.0
+    },
+    "EEEOutputThresholds": {
+        "min": 0.0,
+        "max": 127.0
+    },
+    "OOOOutputThresholds": {
+        "min": 0.0,
+        "max": 127.0
+    },
+    "AAALocked": false,
+    "EEELocked": false,
+    "OOOLocked": false,
+    "AAAccNum": 20,
+    "EEEccNum": 21,
+    "OOOccNum": 22,
+    "ENVccNum": 11,
+    "ENVEnabled": true,
+    "ENVInputThresholds": {
+        "min": 0.0,
+        "max": 127.0
+    },
+    "ENVOutputThresholds": {
+        "min": 63.0,
+        "max": 127.0
+    },
+    "TriggersMidiChannel": 10,
+    "PitchMidiChannel": 1,
+    "ChordsMidiChannel": 1,
+    "PitchBendType": 0,
+    "PitchBendSynth": true,
+    "PitchBendChords": false,
+    "profileName": "Whistle",
+    "DublerModel": {
+        "appVersion": "2.7.2",
+        "audioOutputEnabled": true,
+        "midiOutputEnabled": true,
+        "triggerSensitivity": 0.5,
+        "octaveShift": 2
+    }
+}

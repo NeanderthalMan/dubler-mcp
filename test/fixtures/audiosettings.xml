@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DEVICESETUP deviceType="CoreAudio" audioOutputDeviceName="MacBook Pro Speakers"
+             audioInputDeviceName="" audioDeviceRate="48000.0" audioDeviceBufferSize="128"
+             audioDeviceInChans="0"/>

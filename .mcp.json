@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "dubler": { "command": "node", "args": ["src/cli.js"] }
+  }
+}

@@ -1,0 +1,93 @@
+{
+    "Scale": {
+        "rootName": "A",
+        "patternName": "Major",
+        "scaleNotes": {
+            "type": 0,
+            "data": 2902
+        },
+        "toggleMask": {
+            "type": 0,
+            "data": 4095
+        },
+        "autoKeyDetect": false
+    },
+    "Chords": {
+        "chordsEnabled": false,
+        "octaveShift": 1,
+        "octaveFollow": true,
+        "rootNoteBassline": true,
+        "chordPreset": "Triads",
+        "voicingPreset": "Cluster"
+    },
+    "Pitch": {
+        "pitchEnabled": true,
+        "pitchStickiness": 0.75,
+        "pitchInputGain": 0.5,
+        "pitchBendEnabled": false,
+        "pitchBendRange": 12,
+        "velocityResponse": false
+    },
+    "triggers": {
+        "triggersEnabled": true,
+        "triggersInfo": [],
+        "numTriggers": 0,
+        "triggersData": {}
+    },
+    "synthPreset": "Pure",
+    "chordsPreset": "Pad",
+    "AAAInputThresholds": {
+        "min": 0.0,
+        "max": 127.0
+    },
+    "EEEInputThresholds": {
+        "min": 0.0,
+        "max": 127.0
+    },
+    "OOOInputThresholds": {
+        "min": 0.0,
+        "max": 127.0
+    },
+    "AAAOutputThresholds": {
+        "min": 0.0,
+        "max": 127.0
+    },
+    "EEEOutputThresholds": {
+        "min": 0.0,
+        "max": 127.0
+    },
+    "OOOOutputThresholds": {
+        "min": 0.0,
+        "max": 127.0
+    },
+    "AAALocked": false,
+    "EEELocked": false,
+    "OOOLocked": false,
+    "AAAccNum": 20,
+    "EEEccNum": 21,
+    "OOOccNum": 22,
+    "ENVccNum": 11,
+    "ENVEnabled": true,
+    "ENVInputThresholds": {
+        "min": 0.0,
+        "max": 127.0
+    },
+    "ENVOutputThresholds": {
+        "min": 63.0,
+        "max": 127.0
+    },
+    "TriggersMidiChannel": 10,
+    "PitchMidiChannel": 1,
+    "ChordsMidiChannel": 1,
+    "PitchBendType": 0,
+    "PitchBendSynth": true,
+    "PitchBendChords": false,
+    "profileName": "Untitled",
+    "DublerModel": {
+        "appVersion": "2.4.0",
+        "audioOutputEnabled": true,
+        "midiOutputEnabled": true,
+        "triggerSensitivity": 0.5,
+        "octaveShift": 0
+    }
+}

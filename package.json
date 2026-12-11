@@ -1,0 +1,37 @@
+{
+  "name": "dubler-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Vochlea Dubler 2: set key, scale, octave and pitch settings by editing Dubler's profile files, and listen to its MIDI port.",
+  "type": "module",
+  "bin": {
+    "dubler-mcp": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test test/*.test.js",
+    "doctor": "node src/cli.js doctor"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "dubler",
+    "vochlea",
+    "midi",
+    "model-context-protocol"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.1",
+    "zod": "^4.6.5"
+  },
+  "optionalDependencies": {
+    "@julusian/midi": "^3.8.1"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ]
+}

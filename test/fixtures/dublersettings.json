@@ -1,0 +1,22 @@
+{
+    "AppSettings": {
+        "calibrationRecords": [
+            {
+                "deviceType": "CoreAudio",
+                "deviceName": "PreSonus AudioBox iOne",
+                "deviceChannel": 0,
+                "datetime": "Thu Apr 23 19:21:54 2026",
+                "calibratedLevel": 4.783597469329834
+            }
+        ],
+        "showWelcomeScreen": true,
+        "windowScale": 1.0,
+        "showTrialReminders": true,
+        "showAudioSetupOnStartup": false,
+        "language": "",
+        "showAboutChromaticScalePopup": true,
+        "learnAreaNotification": 0,
+        "newFeatureAnnouncement": 2,
+        "isNewUser": false
+    }
+}
